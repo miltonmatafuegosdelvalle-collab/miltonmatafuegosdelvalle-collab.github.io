@@ -63,3 +63,13 @@ html{scroll-behavior:smooth}section[id]{scroll-margin-top:72px}
 .contacto{text-align:center;padding:8px 0 64px}.contacto p{color:var(--gris);max-width:36em;margin:0 auto 20px}
 @media (max-width:900px){.tarjetas.cuatro,.confianza{grid-template-columns:1fr 1fr}}
 @media (max-width:760px){header nav{display:none}.acciones{justify-content:center}.pro{grid-template-columns:1fr;padding:22px}.confianza,.tarjetas.cuatro{grid-template-columns:1fr}}
+/* íconos SVG (Material Design Icons) */
+.ic{width:1.15em;height:1.15em;fill:currentColor;flex:none;vertical-align:-.2em}
+.hero .etiqueta{display:inline-flex;align-items:center;gap:6px}
+.boton{display:inline-flex;align-items:center;gap:8px}
+.marca img{border-radius:9px}
+.confianza div{gap:4px}
+.confianza .ic.grande{width:40px;height:40px;padding:8px;border-radius:12px;background:var(--suave);color:var(--turq);margin-bottom:8px;vertical-align:0}
+.rubros li span{display:grid;place-items:center;width:38px;height:38px;border-radius:11px;background:var(--suave);color:var(--turq);font-size:0}
+.rubros li span .ic{width:22px;height:22px;vertical-align:0}
+.hero img{height:auto}
